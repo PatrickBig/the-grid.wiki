@@ -1,5 +1,3 @@
-# Creating a new query runner
-
 Adding support for new query runners can be done in the `TheGrid.QueryRunners` project.
 
 
